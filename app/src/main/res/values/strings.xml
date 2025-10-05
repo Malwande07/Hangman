@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Hangman</string>
+    <string name="new_game">New Game</string>
+    <string name="hint">Hint</string>
+    <string name="used_letters">Used:</string>
+    <string name="hangman_image">Hangman drawing</string>
+</resources>
